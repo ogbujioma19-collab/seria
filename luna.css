@@ -1,0 +1,222 @@
+
+/* General styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #808080;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+
+.log1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #808080;
+    flex-wrap: wrap;
+}
+
+.box2 img {
+    width: 100px;
+    height: 70px;
+    object-fit: contain;
+    background-color: white;
+    padding: 5px;
+}
+
+.box3 {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.box3 a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+}
+
+.box3 a:hover {
+    color: red;
+}
+
+/* Hero section */
+
+.hero {
+    background-image: url(../favourite/image/ai-generated-a-red-sports-car-is-driving-down-a-road-free-photo.jpeg);
+    min-height: 60vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.hint {
+    min-height: 60vh;
+    background-color: rgba(0, 0, 0, 0.705);
+    text-align: center;
+    padding: 100px 15px 40px;
+}
+
+.hint h1 {
+    color: white;
+    font-size: 40px;
+    font-family: 'Gill Sans', sans-serif;
+    margin-bottom: 25px;
+}
+
+.hint button {
+    width: 150px;
+    max-width: 45%;
+    height: 40px;
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 255, 0.918);
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.hint button:hover {
+    background-color: red;
+}
+
+/* Product section */
+
+.body {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.body2 {
+    text-align: center;
+    margin-top: 10px;
+    background-color: #555;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.body2 img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    padding: 5px;
+    background-color: rgba(0, 0, 255, 0.705);
+}
+
+.body2 p {
+    color: white;
+    margin: 15px 0;
+}
+
+.body2 button {
+    width: 100%;
+    max-width: 150px;
+    height: 40px;
+    background-color: rgba(0, 0, 255, 0.726);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+
+.footer {
+    background-color: white;
+    min-height: 80px;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.footer h3 {
+    color: rgba(0, 0, 255, 0.726);
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    .log1 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .box3 {
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .body {
+        grid-template-columns: auto ;
+    }
+
+    .hint h1 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 480px) {
+
+    .log1 {
+        flex-direction: column;
+    }
+
+    .box2 img {
+        width: 90px;
+        height: 60px;
+    }
+
+    .box3 {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .box3 a {
+        padding: 5px;
+    }
+
+    .hero {
+        min-height: 45vh;
+    }
+
+    .hint {
+        min-height: 45vh;
+        padding: 70px 10px 30px;
+    }
+
+    .hint h1 {
+        font-size: 25px;
+    }
+
+    .hint button {
+        width: 120px;
+        max-width: 45%;
+    }
+
+    .body {
+        grid-template-columns: auto;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .body2 img {
+        height: 200px;
+    }
+
+}

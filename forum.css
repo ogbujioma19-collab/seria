@@ -1,0 +1,103 @@
+body{
+    background-color: black;
+}
+.box{
+    width: 90%;
+    height: 75px;
+    background-color: white;
+    border-radius: 10px;
+    margin: 50px;
+  
+
+}
+
+.box h1{
+    text-align: center;
+    padding-top: 0px;
+    font-size: 50px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 1px 2px 2px red, 2px 3px 3px blue;
+
+
+}
+
+.box2{
+    width: 85.5%;
+    height: 95vh;
+    background-color: white;
+    border-radius: 10px;
+    margin: 50px;
+    padding: 30px;
+
+}
+
+
+input{
+    width: 95%;
+    height: 20px;
+    margin: 10px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+
+}
+
+input:hover{
+    background-color: bisque;
+    color: black;
+}
+
+select{
+
+     width: 97%;
+    height: 40px;
+    margin: 10px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+
+}
+select:hover{
+    background-color: bisque;
+    color: black;
+}
+
+textarea{
+    width: 95%;
+    height: 80px;
+    margin: 10px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+}
+textarea:hover{
+    background-color: bisque;
+    color: black;
+}
+
+input[type=submit]{
+    width: 20%;
+    height: 35px;
+    
+}
+input[type=submit]:hover{
+    background-color: bisque;
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
